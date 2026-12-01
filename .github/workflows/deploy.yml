@@ -31,7 +31,10 @@ jobs:
           echo "VITE_BASE=$BASE" >> "$GITHUB_ENV"
           echo "VITE_SITE_URL=https://$OWNER.github.io$BASE" >> "$GITHUB_ENV"
       - run: npm ci
-      - run: npm run build
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Build project
+        run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
