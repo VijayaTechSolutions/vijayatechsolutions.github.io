@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="./src/assets/vijaya-mark.svg"
+    />
+    <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon.png" />
+    <title>Vijaya Tech Solutions || Logic first Magic later</title>
+    <meta name="description" content="Websites, web and mobile apps, payment gateway integration, deployment and ready-made tools like VaagaBill. Logic first, magic later." />
+    <meta name="theme-color" content="#252645" />
+
+    <!-- SEO URLs come from VITE_SITE_URL (set automatically by the GitHub Actions deploy, see .env.production and README) -->
+    <link rel="canonical" href="%VITE_SITE_URL%" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="keywords" content="website development, web application development, mobile app development, payment gateway integration, deployment, freelance developer, Tamil Nadu, VaagaBill, bike workshop billing app" />
+    <meta name="author" content="Vijaya Tech Solutions" />
+    <meta name="geo.region" content="IN-TN" />
+
+    <!-- Open Graph / WhatsApp / Facebook / LinkedIn previews -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Vijaya Tech Solutions" />
+    <meta property="og:title" content="Vijaya Tech Solutions | Websites, Apps and Business Software" />
+    <meta property="og:description" content="Websites, web and mobile apps, payment gateway integration and deployment. Ready-made tools like VaagaBill for bike workshops. Logic first, magic later." />
+    <meta property="og:url" content="%VITE_SITE_URL%" />
+    <meta property="og:image" content="%VITE_SITE_URL%og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Vijaya Tech Solutions: Logic first, magic later" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:locale:alternate" content="ta_IN" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Vijaya Tech Solutions | Websites, Apps and Business Software" />
+    <meta name="twitter:description" content="Websites, web and mobile apps, payment gateway integration and deployment. Logic first, magic later." />
+    <meta name="twitter:image" content="%VITE_SITE_URL%og-image.png" />
+
+    <!-- Structured data for Google -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "%VITE_SITE_URL%#website",
+            "url": "%VITE_SITE_URL%",
+            "name": "Vijaya Tech Solutions",
+            "inLanguage": ["en-IN", "ta-IN"]
+          },
+          {
+            "@type": "ProfessionalService",
+            "@id": "%VITE_SITE_URL%#business",
+            "name": "Vijaya Tech Solutions",
+            "url": "%VITE_SITE_URL%",
+            "logo": "%VITE_SITE_URL%favicon.svg",
+            "image": "%VITE_SITE_URL%og-image.png",
+            "slogan": "Logic first, magic later",
+            "description": "Freelance software studio building websites, web applications and mobile apps, integrating payment gateways, deploying products and solving business problems with software.",
+            "areaServed": { "@type": "Country", "name": "India" },
+            "knowsLanguage": ["en", "ta"],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Services",
+              "itemListElement": [
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website development" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web application development" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mobile app development" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Payment gateway integration" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Deployment and hosting" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business problem solutions" } }
+              ]
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "VaagaBill",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Android",
+            "description": "Offline billing app for bike workshops. PDF bills saved month by month and shared on WhatsApp.",
+            "publisher": { "@id": "%VITE_SITE_URL%#business" }
+          }
+        ]
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <h1>Vijaya Tech Solutions: Logic first, magic later</h1>
+      <p>Website development, web and mobile app development, payment gateway integration, deployment and hosting, and business problem solutions. Ready-made tool: VaagaBill, an offline billing app for bike workshops.</p>
+    </noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
